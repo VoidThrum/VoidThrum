@@ -1,15 +1,34 @@
+# VoidThrum
 
-<!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=SoulVoidNova&bg_color=000000&color=fafafa&line=c77605&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)  -->
+I'm a freelance fullstack engineer. I teach testers, QA engineers and beginners to build and automate things with AI, and I also do security code reviews, web apps and Linux server setup.
 
+My website has the details: [voidthrum.github.io](https://voidthrum.github.io/), also in [Tiếng Việt](https://voidthrum.github.io/vi/) and [中文](https://voidthrum.github.io/zh/).
 
+## What I can help with
 
-<!-- Copy-paste in your Readme.md file
+- Learning to build with AI tools, starting from setup (Node, Python, Git, API keys) and getting to the point where you can read and check what the AI wrote.
+- Turning manual test cases into Playwright or WebdriverIO tests that run in CI.
+- Reviewing an app you built with AI, then showing you how to catch the same problems yourself: secrets in the code, missing permission checks, unsafe uploads.
+- Security review of production code. I run Semgrep, Trivy, gitleaks and OSV-Scanner first, then check what they find by hand, and I write up each issue with steps to reproduce and a fix.
+- Laravel, React and Astro apps, and the server they run on (nginx, Docker, GitLab CI).
 
-<a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=1091649&period=all_times" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=1091649&period=all_times&image_size=auto&color_scheme=dark" width="721" height="auto">
-    <img alt="Contribution Time Distribution of @SoulVoidNova" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=1091649&period=all_times&image_size=auto&color_scheme=light" width="721" height="auto">
-  </picture>
-</a>
+A single lesson or one review is fine as a start. To ask about a job, use the email button on [the website](https://voidthrum.github.io/#services).
 
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
+## Personal projects
+
+- [PhoLink](https://github.com/VoidThrum/pholink) lets you control your own Linux or Windows machine from a browser on the same LAN or VPN. There is no central server and no account; a device has to be approved by the host or use a WebAuthn passkey, and updates are signed. It is an unofficial fork of [Lunaris](https://github.com/collyn/lunaris), written in Rust. [Project page](https://voidthrum.github.io/pholink/).
+- [Tinh Mệnh Đồ](https://tinhmenhdo.com/) is a Vietnamese astrology and lunar calendar site (Tử Vi, Tứ Trụ, Kinh Dịch, Kỳ Môn) built with Astro. The source is private.
+- [tinhmenhdo-ubuntu](https://github.com/VoidThrum/tinhmenhdo-ubuntu) is a Debian metapackage and APT repository that strips Snap, Ubuntu Dock and Yaru from Ubuntu, leaving stock GNOME, and sets up Flatpak, Zsh and the SKey Vietnamese input method.
+- [anvildroid](https://github.com/VoidThrum/anvildroid) is my fork of a Rust GUI for running Android apps in Waydroid. I added a high-contrast HUD skin and fixed a few UI bugs.
+
+## Tools I use
+
+Languages: Python, TypeScript, PHP, Go, Rust, Shell
+
+Security: Semgrep, Trivy, OSV-Scanner, gitleaks, Hadolint, OWASP ZAP, Nuclei
+
+DevOps: Ubuntu, Debian, Docker, GitLab CI, Kubernetes, Helm, Harbor, nginx, Debian packaging
+
+AI: RAG, Qdrant, Langfuse, MCP servers, Telegram bots, Open WebUI, Dify, Ollama
+
+Web: Laravel, React, Vue, Astro, Next.js, MySQL, MongoDB, MQTT
